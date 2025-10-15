@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\UNREAL_ENGIN_FILE\\SpartaProject\\Source\\SpartaProject\\SpartaProject.Build.cs",
+		"C:\\UNREAL_ENGIN_FILE\\SpartaProject\\Source\\SpartaProject.Target.cs",
+		"C:\\UNREAL_ENGIN_FILE\\SpartaProject\\Source\\SpartaProjectEditor.Target.cs"
+	],
+	"EngineVersion": "5.6.1"
+}
